@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-d9ahpg.cuansalam.cfd/sitemap.xml
